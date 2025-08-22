@@ -17,7 +17,7 @@ body {
 a.triangle-link {
   text-decoration: underline;
   font-weight: 700;
-  font-family: var(--second-family);
+  font-size: 16px;
   color: #d4d6d4;
 
   transition: color .3s;
@@ -349,4 +349,58 @@ a.triangle-link--yellow:hover {
 .product__card--right .feedback {
   right: 23%;
   left: auto;
+}
+
+/* -----------deation---------- */
+
+.deation {
+  margin-top: 50px;
+}
+
+.deation .container {
+  padding-top: 150px;
+}
+
+.deation__title {
+  margin-bottom: 60px;
+
+  width: 610px;
+
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.3;
+  color: #4d533c;
+}
+
+.deation__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.deation__list-wrapper {
+  padding: 30px 30px 36px;
+  max-width: 255px;
+  height: 310px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.deation__list-title {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: #4d533c;
+}
+
+.deation__title-text {
+  margin-top: 20px;
+
+  font-size: 14px;
+  line-height: 1.9;
+  color: #21384299;
 }
