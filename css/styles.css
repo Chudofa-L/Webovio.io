@@ -106,3 +106,32 @@ a.triangle-link--yellow {
   line-height: 1.6;
   color: #fff;
 }
+
+/* -------------client-------------- */
+
+.client {
+  border-radius: 2px;
+  width: 1276px;
+
+  position: absolute;
+  top: 85%;
+  right: 0;
+  z-index: 10;
+  
+  background-color: #fff;
+  box-shadow: 50px 50px 100px 0 rgba(0, 0, 0, 0.15);
+}
+
+.client-container {
+  padding: 60px 166px 54px 65px;
+}
+
+.client img {
+  height: 113px;
+
+  margin-left: 50px;
+}
+
+.client img:first-child {
+  margin-left: 0;
+}
